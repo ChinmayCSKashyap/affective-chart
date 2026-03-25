@@ -1,0 +1,7 @@
+{
+  "prompt": "Satellite-style cinematic image of Earth at night, viewed from space, where instead of city lights the continents are covered with glowing wildfire patterns spreading like veins across the land. The fires form continuous networks of burning orange and red, merging into large regions of destruction rather than isolated points. Thick smoke clouds drift over the surface, partially obscuring continents. Oceans remain dark and silent, emphasizing contrast. The glow feels overwhelming and uncontrollable. Mood: suffocating, overwhelming, irreversible damage. Color palette: deep black space, dark blue oceans, intense fiery orange and red veins, dim grey smoke. Composition: Earth slightly off-center with large empty space around it. Highly detailed, photorealistic, magazine cover quality. No text, no labels, no legends, no numbers, no charts, no graphs.",
+  "model": "DALL·E 3",
+  "dataset_name": "NASA FIRMS MODIS 2015 Global Fire Data",
+  "dataset_url": "https://firms.modaps.eosdis.nasa.gov/country/",
+  "insight": "In 2015, thousands of wildfires burned simultaneously across the planet, turning entire regions into continuous zones of destruction rather than isolated events."
+}
